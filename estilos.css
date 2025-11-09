@@ -1,0 +1,79 @@
+:root {
+  --color-principal: #2ab4a4;
+  --color-secundario: #264653;
+  --color-fondo: #d18989;
+  --color-resalte: #ca950f;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--color-fondo);
+  color: var(--color-secundario);
+  margin: 0;
+  padding: 20px;
+}
+
+header, footer {
+  background-color: var(--color-principal);
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+h1, h2 {
+  margin: 10px 0;
+}
+
+main {
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+section {
+  background-color: rgb(233, 229, 229);
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(214, 212, 213, 0.3);
+}
+
+button {
+  background-color: var(--color-principal);
+  color: write(226, 212, 10);
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-left: 10px;
+}
+
+button:hover {
+  background-color: var(--color-resalte);
+  color: var(--color-secundario);
+}
+
+#lista-habilidades li {
+  display: inline-block;
+  background-color: var(--color-principal);
+  color: white;
+  margin: 5px;
+  padding: 6px 12px;
+  border-radius: 15px;
+  cursor: default;
+}
+
+.resaltado {
+  background-color: var(--color-resalte) !important;
+  color: var(--color-secundario) !important;
+}
+
+.oculto {
+  display: none;
+}
+
+.mostrado {
+  display: block;
+}
+.oculto {
+  display: none;
+}

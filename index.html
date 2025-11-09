@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MI HOJA DE VIDA</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header>
+    <!--<header> Es la parte superior con datos personales-->
+    <h1>Gonzalo Solórzano</h1>
+    <p>Estudiante universitario</p>
+    <p>Tel: 0985282794 | Email: wgsolorzano1.@espe.edu.ec| 
+      >
+        <!-- starget="_blank" habre una nueva pestaña -->
+       <a href="https://www.linkedin.com/in/william-gonzalo/" target="_blank">LinkedIn</a>
+    </p>
+  </header>
+
+  <main>
+    <!-- <main> el contenido principal de la página.-->
+    <section id="perfil">
+      <h2>Perfil Profesional</h2>
+      <p>Soy un estudiante de Ing. en tecnologias de la información es una carrera que me podra habrir muchas puertas en el futuro el aumentar cada vez mi conocimiento me interesa aprender desarrollo web y mejorar mis habilidades día a día.</p>
+    </section>
+
+    <section id="formacion">
+      <h2>Formación Académica</h2>
+      <ul>
+        <!-- se utiliza el li para que vaya en forma ordenada -->
+        <li>Ing. en sistemas cuarto semestre aprobado (retirado) </li>
+        <li>Estudiante de tecnologias de la informacion (en curso 6° semestre)</li>
+      </ul>
+    </section>
+
+   <section id="experiencia">
+  <h2>
+    Experiencia y Proyectos
+    <button id="btn-toggle-experiencia">Ocultar</button>
+  </h2>
+  <div id="contenido-experiencia">
+    <p><strong>Proyecto Web Personal:</strong> Construcción de una página web con HTML, CSS, y JavaScript.</p>
+    <p><strong>Vinculación en una Escuela:</strong> Soporte técnico-redes-mantenimiento de computadoras.</p>
+  </div>
+</section>
+
+
+    <section id="habilidades">
+      <h2>Habilidades Técnicas</h2>
+      <ul id="lista-habilidades">
+        <!-- Los eventos onmouseover y onmouseout son para que, al pasar el cursor sobre la habilidad, se resalte-->
+        <li onmouseover="resaltar(this)" onmouseout="quitarResalte(this)">HTML</li>
+        <li onmouseover="resaltar(this)" onmouseout="quitarResalte(this)">CSS</li>
+        <li onmouseover="resaltar(this)" onmouseout="quitarResalte(this)">JavaScript</li>
+        <li onmouseover="resaltar(this)" onmouseout="quitarResalte(this)">Git</li>
+      </ul>
+    </section>
+
+    <section id="habilidades-blandas">
+      <h2>Habilidades</h2>
+      <ul>
+        <li>Respetuosa</li>
+        <li>Trabajo en equipo</li>
+        <li>Honesto</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Gonzalo Solorzano - Mi Hoja de Vida</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
